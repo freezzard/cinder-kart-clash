@@ -1,0 +1,39 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #1b0f2e; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  overflow: hidden;
+}
+#stage { position: relative; width: min(100vw, 177.78vh); }
+#race {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #ffb35c;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+}
+#touch {
+  position: absolute;
+  inset: auto 10px 10px 10px;
+  display: none;
+  justify-content: space-between;
+  gap: 10px;
+  pointer-events: none;
+}
+#touch button {
+  pointer-events: auto;
+  min-width: 76px;
+  min-height: 58px;
+  border: 3px solid #fff3d6;
+  border-radius: 16px;
+  background: rgba(24, 10, 38, 0.72);
+  color: #fff3d6;
+  font: 800 18px "Trebuchet MS", Verdana, sans-serif;
+}
+@media (pointer: coarse) {
+  #touch { display: flex; }
+}
